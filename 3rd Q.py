@@ -1,9 +1,6 @@
-def Max_out_of_three(A, B, C):
-    if A == B == C:
-        print(-1)
-    elif A >= B and A >= C:
-        print(A)
-    elif B >= A and B >= C:
-        print(B)
-    else:
-        print(C)
+A = 1
+B = 10
+if A>3 or B<3:
+  print(True)
+else:
+    print(False)
